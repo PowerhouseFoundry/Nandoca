@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nandoca Training</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <section class="signin-screen active-view" id="signinView" aria-label="Sign in screen">
+    <img class="signin-photo" src="assets/signin-photo-placeholder.png" alt="Nandoca team member">
+    <div class="signin-overlay"></div>
+    <div class="signin-content">
+      <div class="signin-wordmark">
+        <span class="signin-ola">Ol&aacute;</span>
+        <span class="signin-nandoca">Nandoca</span>
+      </div>
+      <button class="signin-button" id="signInButton" type="button">Sign in</button>
+    </div>
+  </section>
+
+  <div class="app-shell hidden" id="appShell">
+    <header class="hero">
+      <div class="brand-row brand-row-app">
+        <img class="brand-logo" src="assets/brand-logo-placeholder.png" alt="Placeholder Nando's logo">
+        <div class="hero-copy">
+          <p class="hero-kicker">Nandoca training</p>
+          <h1>Ol&aacute;, Nandoca</h1>
+          <p class="hero-subtitle">Choose a training activity.</p>
+        </div>
+      </div>
+      <div class="hero-meta">
+        <div class="hero-user-card">
+          <span class="hero-user-label">Signed in as</span>
+          <strong>0001</strong>
+        </div>
+        <button class="hero-ghost-button" id="heroHomeButton" type="button">Home</button>
+      </div>
+    </header>
+
+    <main class="content" id="mainContent">
+      <section class="home-view active-view" id="homeView" aria-label="Training sections">
+        <div class="home-section-header">
+          <span class="home-section-chip">Training hub</span>
+          <h2>Ready to learn</h2>
+          <p>Choose an activity to begin.</p>
+        </div>
+
+        <div class="training-grid">
+          <button class="training-card red" data-section="spot">
+            <span class="card-step">Activity 1</span>
+            <span class="card-title">Spot the Mistake</span>
+            <span class="card-text">Find what is wrong.</span>
+            <span class="arrow">›</span>
+          </button>
+
+          <button class="training-card orange" data-section="journey">
+            <span class="card-step">Activity 2</span>
+            <span class="card-title">Customer Journey</span>
+            <span class="card-text">Learn the order of service.</span>
+            <span class="arrow">›</span>
+          </button>
+
+          <button class="training-card green" data-section="say">
+            <span class="card-step">Activity 3</span>
+            <span class="card-title">What Should I Say?</span>
+            <span class="card-text">Choose the best thing to say.</span>
+            <span class="arrow">›</span>
+          </button>
+
+          <button class="training-card teal" data-section="problems">
+            <span class="card-step">Activity 4</span>
+            <span class="card-title">Customer Problems</span>
+            <span class="card-text">Learn what to do when things go wrong.</span>
+            <span class="arrow">›</span>
+          </button>
+
+          <button class="training-card charcoal" data-section="menu">
+            <span class="card-step">Activity 5</span>
+            <span class="card-title">Menu Sprint</span>
+            <span class="card-text">Use the iPad menu and find items fast.</span>
+            <span class="arrow">›</span>
+          </button>
+
+          <button class="training-card gold" data-section="skills">
+            <span class="card-step">Activity 6</span>
+            <span class="card-title">Build Your Skills</span>
+            <span class="card-text">Watch, practise and master job skills.</span>
+            <span class="arrow">›</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="section-view" id="sectionView" aria-live="polite">
+        <button class="back-button" id="backButton">‹ Home</button>
+        <div class="section-panel">
+          <span class="section-chip" id="sectionChip">Training</span>
+          <h2 id="sectionTitle">Section title</h2>
+          <p id="sectionIntro">Section introduction</p>
+          <div class="demo-box" id="sectionDemo"></div>
+        </div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <button class="nav-item active" data-nav="home">Home</button>
+      <button class="nav-item" data-nav="badges">Badges</button>
+      <button class="nav-item" data-nav="progress">Progress</button>
+
+    </nav>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

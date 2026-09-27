@@ -5985,7 +5985,10 @@ body {
 }
 
 .signin-content {
-  position: relative;
+  position: absolute;
+  left: 50%;
+  bottom: max(28px, env(safe-area-inset-bottom));
+  transform: translateX(-50%);
   z-index: 2;
   width: min(88vw, 390px);
   padding: 24px;
